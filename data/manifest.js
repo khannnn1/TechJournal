@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-11-26",
+    "numero": 22,
+    "manchete": "1Password confirma invasão e roubo de dados de clientes, mas diz que cofres estão seguros"
+  },
+  {
     "data": "2026-11-24",
     "numero": 21,
     "manchete": "Agentes de IA de hackers acharam e exploraram uma falha inédita quase sem ajuda humana, diz a Amazon"
