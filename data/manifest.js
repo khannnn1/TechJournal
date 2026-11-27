@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-11-27",
+    "numero": 23,
+    "manchete": "SAP confirma incidente de segurança depois de atividade suspeita no GitHub"
+  },
+  {
     "data": "2026-11-26",
     "numero": 22,
     "manchete": "1Password confirma invasão e roubo de dados de clientes, mas diz que cofres estão seguros"
