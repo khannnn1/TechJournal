@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-11-28",
+    "numero": 24,
+    "manchete": "Falha sem correção no Cacti permite executar comandos sem login"
+  },
+  {
     "data": "2026-11-27",
     "numero": 23,
     "manchete": "SAP confirma incidente de segurança depois de atividade suspeita no GitHub"
