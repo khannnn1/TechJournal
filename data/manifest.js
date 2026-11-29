@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-11-29",
+    "numero": 25,
+    "manchete": "Instaladores oficiais do Q-Dir e do DesktopOK traziam trojan em Python"
+  },
+  {
     "data": "2026-11-28",
     "numero": 24,
     "manchete": "Falha sem correção no Cacti permite executar comandos sem login"
