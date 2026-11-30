@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-11-30",
+    "numero": 26,
+    "manchete": "Invasão na easyDNS expõe dados de clientes e chaves da AWS"
+  },
+  {
     "data": "2026-11-29",
     "numero": 25,
     "manchete": "Instaladores oficiais do Q-Dir e do DesktopOK traziam trojan em Python"
