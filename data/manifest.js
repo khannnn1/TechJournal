@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-01",
+    "numero": 27,
+    "manchete": "CISA alerta para ataques automatizados por frameworks ofensivos de IA"
+  },
+  {
     "data": "2026-11-30",
     "numero": 26,
     "manchete": "Invasão na easyDNS expõe dados de clientes e chaves da AWS"
