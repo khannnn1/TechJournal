@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-02",
+    "numero": 28,
+    "manchete": "Canadá diz que ataque com ferramentas de IA invadiu sistema de licenças de exportação"
+  },
+  {
     "data": "2026-12-01",
     "numero": 27,
     "manchete": "CISA alerta para ataques automatizados por frameworks ofensivos de IA"
