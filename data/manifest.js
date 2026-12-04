@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-04",
+    "numero": 29,
+    "manchete": "Chrome vai deixar de confiar em certificados ligados a chaves ECDSA P-256 em março de 2027"
+  },
+  {
     "data": "2026-12-02",
     "numero": 28,
     "manchete": "Canadá diz que ataque com ferramentas de IA invadiu sistema de licenças de exportação"
