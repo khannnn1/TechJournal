@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-06",
+    "numero": 30,
+    "manchete": "Mixpanel revela nova invasão que atingiu parte dos clientes"
+  },
+  {
     "data": "2026-12-04",
     "numero": 29,
     "manchete": "Chrome vai deixar de confiar em certificados ligados a chaves ECDSA P-256 em março de 2027"
