@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-07",
+    "numero": 31,
+    "manchete": "Microsoft alerta para zero-day no Exchange já explorado em ataques"
+  },
+  {
     "data": "2026-12-06",
     "numero": 30,
     "manchete": "Mixpanel revela nova invasão que atingiu parte dos clientes"
