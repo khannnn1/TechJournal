@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-08",
+    "numero": 32,
+    "manchete": "HashiCorp investiga invasão que pode ter exposto chaves de assinatura de software"
+  },
+  {
     "data": "2026-12-07",
     "numero": 31,
     "manchete": "Microsoft alerta para zero-day no Exchange já explorado em ataques"
