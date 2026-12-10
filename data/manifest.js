@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-10",
+    "numero": 34,
+    "manchete": "Falha NemesIIS já é explorada em massa horas depois da correção"
+  },
+  {
     "data": "2026-12-09",
     "numero": 33,
     "manchete": "Microsoft corrige número recorde de falhas e alerta para zero-day no Exchange"
