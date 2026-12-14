@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-14",
+    "numero": 35,
+    "manchete": "Falha no armazenamento da Azure derruba serviços e cancela voos na Índia"
+  },
+  {
     "data": "2026-12-10",
     "numero": 34,
     "manchete": "Falha NemesIIS já é explorada em massa horas depois da correção"
