@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-15",
+    "numero": 36,
+    "manchete": "Falha NemesIIS ganha worm automático e atinge dezenas de sites do governo dos EUA"
+  },
+  {
     "data": "2026-12-14",
     "numero": 35,
     "manchete": "Falha no armazenamento da Azure derruba serviços e cancela voos na Índia"
