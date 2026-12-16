@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-16",
+    "numero": 37,
+    "manchete": "Anthropic, OpenAI e Meta derrubam rede russa que usava IA para recrutar soldados"
+  },
+  {
     "data": "2026-12-15",
     "numero": 36,
     "manchete": "Falha NemesIIS ganha worm automático e atinge dezenas de sites do governo dos EUA"
