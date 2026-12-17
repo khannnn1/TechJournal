@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-17",
+    "numero": 38,
+    "manchete": "Falha \"Dirty Wrap\" dá acesso root em kernels Linux desde 2018"
+  },
+  {
     "data": "2026-12-16",
     "numero": 37,
     "manchete": "Anthropic, OpenAI e Meta derrubam rede russa que usava IA para recrutar soldados"
