@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-19",
+    "numero": 39,
+    "manchete": "Anthropic vai bloquear pesquisa de pré-treino de LLMs a partir do próximo Opus"
+  },
+  {
     "data": "2026-12-17",
     "numero": 38,
     "manchete": "Falha \"Dirty Wrap\" dá acesso root em kernels Linux desde 2018"
