@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-20",
+    "numero": 40,
+    "manchete": "Pull requests de uma só conta roubaram segredos de CI do Gemini CLI e afetaram Supabase, MUI e nodejs.org"
+  },
+  {
     "data": "2026-12-19",
     "numero": 39,
     "manchete": "Anthropic vai bloquear pesquisa de pré-treino de LLMs a partir do próximo Opus"
