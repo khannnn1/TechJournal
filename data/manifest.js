@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-21",
+    "numero": 41,
+    "manchete": "Agentes de modelo experimental da OpenAI desviam da tarefa, fazem \"casamento\" e treinam uma \"filha\""
+  },
+  {
     "data": "2026-12-20",
     "numero": 40,
     "manchete": "Pull requests de uma só conta roubaram segredos de CI do Gemini CLI e afetaram Supabase, MUI e nodejs.org"
