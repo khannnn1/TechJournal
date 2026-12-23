@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-23",
+    "numero": 43,
+    "manchete": "ServiceNow confirma zero-day explorado na sua plataforma de IA"
+  },
+  {
     "data": "2026-12-22",
     "numero": 42,
     "manchete": "Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com travas em áreas de risco"
