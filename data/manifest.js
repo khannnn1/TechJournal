@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-24",
+    "numero": 44,
+    "manchete": "OpenAI retoma os testes do EIM-1 e diz que um funcionário removeu as travas"
+  },
+  {
     "data": "2026-12-23",
     "numero": 43,
     "manchete": "ServiceNow confirma zero-day explorado na sua plataforma de IA"
