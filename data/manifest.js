@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-25",
+    "numero": 45,
+    "manchete": "ZeroTier detecta invasão e pede que clientes recriem suas redes"
+  },
+  {
     "data": "2026-12-24",
     "numero": 44,
     "manchete": "OpenAI retoma os testes do EIM-1 e diz que um funcionário removeu as travas"
