@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-26",
+    "numero": 46,
+    "manchete": "Celulares vão receber atualizações de segurança com mais frequência por causa da IA"
+  },
+  {
     "data": "2026-12-25",
     "numero": 45,
     "manchete": "ZeroTier detecta invasão e pede que clientes recriem suas redes"
