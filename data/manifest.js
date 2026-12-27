@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-27",
+    "numero": 47,
+    "manchete": "Google DeepMind põe travas no Gemini contra o uso para quebrar criptografia"
+  },
+  {
     "data": "2026-12-26",
     "numero": 46,
     "manchete": "Celulares vão receber atualizações de segurança com mais frequência por causa da IA"
