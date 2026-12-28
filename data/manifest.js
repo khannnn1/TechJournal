@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-28",
+    "numero": 48,
+    "manchete": "Anthropic confirma módulo no Claude Desktop que vasculhava o PC sem avisar"
+  },
+  {
     "data": "2026-12-27",
     "numero": 47,
     "manchete": "Google DeepMind põe travas no Gemini contra o uso para quebrar criptografia"
