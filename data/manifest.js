@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-29",
+    "numero": 49,
+    "manchete": "Google confirma que invasor copiou código do Gemini 4 Hydrogen e Carbon"
+  },
+  {
     "data": "2026-12-28",
     "numero": 48,
     "manchete": "Anthropic confirma módulo no Claude Desktop que vasculhava o PC sem avisar"
