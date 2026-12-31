@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2026-12-31",
+    "numero": 50,
+    "manchete": "Agências dos EUA apontam DSA e curvas elípticas como os algoritmos mais ameaçados pelas descobertas da IA"
+  },
+  {
     "data": "2026-12-29",
     "numero": 49,
     "manchete": "Google confirma que invasor copiou código do Gemini 4 Hydrogen e Carbon"
