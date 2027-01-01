@@ -1,6 +1,11 @@
 window.TJ = window.TJ || { edicoes: {} };
 window.TJ.manifest = [
   {
+    "data": "2027-01-01",
+    "numero": 51,
+    "manchete": "OpenAI admite que app do Codex enviava alterações de código com a análise de uso desligada"
+  },
+  {
     "data": "2026-12-31",
     "numero": 50,
     "manchete": "Agências dos EUA apontam DSA e curvas elípticas como os algoritmos mais ameaçados pelas descobertas da IA"
